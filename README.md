@@ -5,7 +5,7 @@ I lead AI transformation across Vodacom FinTech Group (including M-PESA Africa),
 An independent open benchmark I run in a personal capacity to measure how AI holds up on African work: local languages, SMS, USSD, phone calls, and real unit economics.
 
 - [Stress-Testing Frontier AI for Africa](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/) (Nov 2026): 28 frontier and open models tested across 10 languages and 4 channels. 1 of 28 cleared 80% across text, local languages, and phone calls; 23 fell below 50%.
-- Open kit & paper: [`afrival/afrival-study-2026`](https://github.com/afrival/afrival-study-2026) (MIT / CC BY 4.0), [20-page working paper (v1.1)](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/afrival-working-paper-2026.pdf), [Hugging Face dataset](https://huggingface.co/datasets/AfriVal/afrival-study-2026), and [Zenodo archive](https://doi.org/10.5281/zenodo.24658654).
+- Open kit & paper: [`afrival/afrival-study-2026`](https://github.com/afrival/afrival-study-2026) (MIT / CC BY 4.0), [working paper](https://njenga.ai/writing/stress-testing-frontier-ai-for-africa/working-paper/afrival-working-paper-2026.pdf), [Hugging Face dataset](https://huggingface.co/datasets/AfriVal/afrival-study-2026), and [Zenodo archive](https://doi.org/10.5281/zenodo.24658654).
 
 ### Selected research & writing
 
